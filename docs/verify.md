@@ -14,7 +14,7 @@ node -e "console.log(require('./').info())"
 ```
 
 `info().manifestSha256` must be `dc4569769900b60381b5bbcd74efdae06713d1a14bbe4e84371b319477219c35`
-for versions 1.1.0 and 1.1.1, which share the same data. The manifest lists the size and SHA-256
+for versions 1.1.0, 1.1.1 and 1.1.2, which share the same data. The manifest lists the size and SHA-256
 of every table, and the engine refuses to compute (`EPHEMERIS_DATA_INVALID`) if a table does not
 match it.
 
