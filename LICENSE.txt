@@ -1,5 +1,6 @@
 ZODIACALLY EPHEMERIS — LICENCE TERMS
 Version 2, 9 November 2026 (replaces version 1 of 4 November 2026)
+Clarified 14 December 2026: section 3 leaves the link attributes to you.
 Licensor: the Zodiacally operator identified at https://www.zodiacally.com/legal-notice/
 Contact: support@zodiacally.com
 
@@ -49,7 +50,10 @@ DE: Astronomische Berechnung: Zodiacally Ephemeris, auf Basis von JPL DE440
 
 For a website or app, a readable line at the end of the reading or result is
 sufficient; link "Zodiacally Ephemeris" to the URL above where hyperlinks are
-supported. Keep the line in exported PDFs, reports, emails and chat responses.
+supported. You choose the attributes of that link: it may carry rel="nofollow",
+rel="ugc", rel="sponsored" or any other value, and these terms never require
+a followed link. Keep the line in exported PDFs, reports, emails and chat
+responses.
 For short formats in which a full line is impractical, such as push
 notifications, widgets, social media posts, calendar entries or voice output,
 a clearly labelled credit reachable from that output (for example a linked
@@ -101,16 +105,17 @@ bezahlte Readings, öffentliche Dienste, Apps, Agenten), weltweit. Bedingungen:
 die sichtbare Herkunftszeile aus Abschnitt 3 in jedem Reading bzw. Ergebnis,
 das anderen Personen gezeigt oder geliefert wird (bei kurzen Formaten genügt
 ein verlinkter Hinweis; per API weitergegebene Ergebnisse müssen die Zeile
-mitliefern), und die Weitergaberegeln aus Abschnitt 4. Die Engine darf weder
-kostenlos noch gegen Entgelt als eigenständige Bibliothek, Paket, Portierung
-oder Datenprodukt veröffentlicht, verbreitet, verkauft, vermietet oder
+mitliefern; der Link darf rel="nofollow" oder andere Attribute tragen), und
+die Weitergaberegeln aus Abschnitt 4. Die Engine darf weder kostenlos noch
+gegen Entgelt als eigenständige Bibliothek, Paket, Portierung oder
+Datenprodukt veröffentlicht, verbreitet, verkauft, vermietet oder
 unterlizenziert werden; Forks zum Einreichen von Änderungen sind erlaubt. Bei
-Verstößen enden die Rechte, leben aber wieder auf, wenn der Verstoß binnen
-30 Tagen behoben wird. Ohne Nennung nur mit einer gesondert erteilten
-White-Label-Lizenz: 690 EUR einmalig zzgl. ggf. USt., für den Lizenznehmer
-und seine Produkte und Kundenprojekte, für die beim Kauf aktuelle Version und
-alle Versionen der folgenden 12 Monate, unbefristet; Hosting, Wartung und
-künftige Versionen werden nicht automatisch zugesagt. Kostenlose Nutzung ohne
-Gewähr, Haftung nur für Vorsatz und grobe Fahrlässigkeit; beim White-Label
-gesetzliche Regeln, soweit nicht anders vereinbart; zwingende gesetzliche
-Haftung bleibt unberührt.
+Verstößen enden die Rechte, leben aber wieder auf, wenn der Verstoß binnen 30
+Tagen behoben wird. Ohne Nennung nur mit einer gesondert erteilten
+White-Label-Lizenz: 690 EUR einmalig zzgl. ggf. USt., für den Lizenznehmer und
+seine Produkte und Kundenprojekte, für die beim Kauf aktuelle Version und alle
+Versionen der folgenden 12 Monate, unbefristet; Hosting, Wartung und künftige
+Versionen werden nicht automatisch zugesagt. Kostenlose Nutzung ohne Gewähr,
+Haftung nur für Vorsatz und grobe Fahrlässigkeit; beim White-Label gesetzliche
+Regeln, soweit nicht anders vereinbart; zwingende gesetzliche Haftung bleibt
+unberührt.

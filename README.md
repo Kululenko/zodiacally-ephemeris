@@ -50,9 +50,9 @@ therefore about 14–24× faster per chart in Node.js. It starts more slowly: lo
 and computing the first chart in a fresh process (Node.js start-up excluded) takes 19.2 ms vs
 10.4 ms, because it loads Node's crypto module and reads and verifies the SHA-256 of its 8 MB of
 tables on first use. Counting start-up, it is ahead in total time only after about 124 charts in
-one process. These measurements were made with version 1.1.0; version 1.1.1 changes only the
+one process. These measurements were made with version 1.1.0; versions 1.1.1 and 1.1.2 change only the
 licence terms, the agent wrapper's licence and attribution texts and the command-line help text,
-so its calculations and data are identical.
+so their calculations and data are identical.
 
 The comparison is not like for like. Zodiacally Ephemeris evaluates precomputed apparent
 longitudes, while the Swiss Ephemeris computes positions, including latitude, distance and their
@@ -325,7 +325,8 @@ distributed as a standalone library. [LICENSE.txt](LICENSE.txt) holds the bindin
   https://www.zodiacally.com/ephemeris/"*
   (German: *"Astronomische Berechnung: Zodiacally Ephemeris, auf Basis von JPL DE440
   (NASA/JPL). https://www.zodiacally.com/ephemeris/"*). A readable line at the end of the reading is
-  enough; link "Zodiacally Ephemeris" where links are supported, and keep the line in exported PDFs,
+  enough; link "Zodiacally Ephemeris" where links are supported (any link attributes, such as
+  `rel="nofollow"`, are fine), and keep the line in exported PDFs,
   reports, emails and chat answers. In short formats where a full line is impractical, such as push
   notifications, widgets, social media posts, calendar entries or voice output, a clearly labelled
   credit reachable from the output (for example a linked caption or a credits page linked from it)

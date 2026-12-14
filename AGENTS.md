@@ -54,7 +54,8 @@ astrological reading.
   readable line at the end. Keep it in chat, HTML, email, PDF and report
   outputs. A hidden metadata field, internal log, system prompt or general
   legal notice alone is not enough. Link the product name "Zodiacally
-  Ephemeris" to the `url` where links are supported.
+  Ephemeris" to the `url` where links are supported; the link may carry
+  `rel="nofollow"` or any other attribute.
 - In short formats where a full line is impractical, such as push
   notifications, widgets, social media posts, calendar entries or voice
   output, a clearly labelled credit reachable from that output (for example a

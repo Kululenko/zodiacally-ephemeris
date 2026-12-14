@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.1.2 — 2026-12-14
+
+- Licence clarification (`LICENSE.txt` section 3, still version 2): the link on "Zodiacally
+  Ephemeris" in the attribution line may carry `rel="nofollow"`, `rel="ugc"`, `rel="sponsored"`
+  or any other attribute; the terms never require a followed link. README and AGENTS.md say the
+  same. Nothing else in the terms changes.
+- Calculations, data tables and `data/manifest.json` are unchanged from 1.1.0 and 1.1.1;
+  `info().version` now reads 1.1.2.
+
 ## 1.1.1 — 2026-11-09
 
 - Licence version 2 (`LICENSE.txt`, 9 November 2026): free for any use, including commercial use
